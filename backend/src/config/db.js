@@ -10,4 +10,3 @@ export const connectDB = async (params) => {
         process.exit(1)
     }
 }
-// mongodb+srv://amarnathks:IWLKAsVHN0vfesLo@cluster0.smwm0zr.mongodb.net/?appName=Cluster0
